@@ -1,0 +1,59 @@
+FOLDO - colours, glass look, symbols, tags and your own image for Windows folders
+
+ENGLISH
+
+You need: Windows 10 or 11. Free. No admin password and no internet needed.
+
+INSTALL
+1. Open "Foldo Setup.exe" and press Yes.
+2. If Windows says "Windows protected your PC": press More info, then Run anyway.
+   This appears because the app has no paid digital signature yet.
+   Only do this if you got the file from the official link.
+3. Foldo opens. Later, find it in the Start menu.
+
+CHANGE A FOLDER
+1. Keep Foldo open and click a folder in Explorer. Hold Ctrl to pick several.
+2. Pick a colour, and Classic or Glass.
+3. Add a tag, symbol, emoji or your own image if you like.
+4. Press Apply.
+
+BACK TO NORMAL: pick the folder, then press "Reset to default".
+
+RIGHT-CLICK MENU: turn on "Show in right-click menu" in the app.
+Then right-click a folder and choose "Customize with Foldo...".
+On Windows 11, press "Show more options" first.
+
+UPDATE: close Foldo and run the new "Foldo Setup.exe".
+
+REMOVE: Windows Settings > Apps > Foldo > Uninstall.
+Customised folders keep their look, so reset them first if you want them normal.
+
+------------------------------------------------------------
+
+HINGLISH
+
+Chahiye: Windows 10 ya 11. Free hai. Admin password aur internet nahi chahiye.
+
+INSTALL
+1. "Foldo Setup.exe" kholein aur Yes dabayein.
+2. "Windows protected your PC" aaye to: More info, phir Run anyway.
+   App par abhi paid digital signature nahi hai, isliye yeh aata hai.
+   Aisa tabhi karein jab file official link se li ho.
+3. Foldo khul jayega. Baad mein Start menu mein milega.
+
+FOLDER BADALNA
+1. Foldo khula rakhein aur Explorer mein folder par click karein. Kai folders ke liye Ctrl dabayein.
+2. Colour chunein, aur Classic ya Glass.
+3. Chahein to tag, symbol, emoji ya apni image lagayein.
+4. Apply dabayein.
+
+WAPAS NORMAL: folder chunein, phir "Reset to default" dabayein.
+
+RIGHT-CLICK MENU: app mein "Show in right-click menu" ON karein.
+Phir folder par right-click karke "Customize with Foldo..." chunein.
+Windows 11 mein pehle "Show more options" dabayein.
+
+UPDATE: Foldo band karein aur naya "Foldo Setup.exe" chalayein.
+
+HATANA: Windows Settings > Apps > Foldo > Uninstall.
+Badle hue folders waise hi rehte hain. Normal chahiye to pehle Reset karein.
